@@ -13,4 +13,5 @@ Aplicație dezvoltată în C# pentru gestionarea rezervărilor, a clienților, a
 | **Chelaru Cristina** | Gestiune centrală & Capacitate | `CapacitateSpecie`, `AgendaPensiunii` | Configurarea locurilor zilnice pe specie, crearea și administrarea rezervărilor (delegare către `Rezervare`), istoricul proprietarului și rapoartele de nopți ocupate / venituri finalizate. |
 
 ## Diagrama de Clase
+![Diagrama de clase v1](Diagrama_v1.png)
 
